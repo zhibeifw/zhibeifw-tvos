@@ -27,7 +27,7 @@ struct TVAboutView: View {
             } footer: {
                 VStack(spacing: 8) {
                     Text("智悲佛网")
-                    Text("版本 " + AppInfo.version)
+                    Text(AppInfo.aboutVersion)
                 }
                 .font(.caption)
                 .frame(maxWidth: .infinity)
