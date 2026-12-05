@@ -2,7 +2,7 @@ import SwiftUI
 import Observation
 import UIKit
 
-/// Apple TV 版入口。共用的状态与动作在 AppCore（ios/Shared/App）；电视自己的界面状态在 TVModel。
+/// Apple TV 版入口。共用的状态与动作在 AppCore（Shared/App）；电视自己的界面状态在 TVModel。
 @main
 struct ZhibeiFWTVApp: App {
     @State private var model = TVModel.shared
